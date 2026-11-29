@@ -1,0 +1,1186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F6F7F9">
+<meta name="description" content="Divyanshi Tyagi — Technical Product Associate with a backend engineering background in payments, refunds, GST integrations, and e-governance platforms.">
+<title>Divyanshi Tyagi | Technical Product Associate</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  color-scheme: light;
+  --bg:#F6F7F9;
+  --surface:#FFFFFF;
+  --ink:#101B33;
+  --muted:#55607A;
+  --line:#D9DEE7;
+  --accent:#1F43A0;
+  --accent-ink:#FFFFFF;
+  --mark:#A8741A;
+  --display:'Source Serif 4',Georgia,serif;
+  --body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
+}
+
+@media(prefers-color-scheme:dark) {
+  :root {
+    color-scheme:dark;
+    --bg:#0C1424;
+    --surface:#121C31;
+    --ink:#E9EDF5;
+    --muted:#A3AEC4;
+    --line:#26324B;
+    --accent:#8FB0F5;
+    --accent-ink:#0A1630;
+    --mark:#D9A441;
+  }
+}
+
+* { box-sizing:border-box; }
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:5rem;
+}
+
+body {
+  margin:0;
+  padding-inline:max(16px,env(safe-area-inset-left,0px));
+  background:var(--bg);
+  color:var(--ink);
+  font:1rem/1.65 var(--body);
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3 {
+  font-family:var(--display);
+  margin:0;
+  line-height:1.12;
+  letter-spacing:-.02em;
+  text-wrap:balance;
+}
+
+p { margin:0; }
+a { color:inherit; }
+
+:focus-visible {
+  outline:2px solid var(--accent);
+  outline-offset:3px;
+}
+
+.wrap {
+  max-width:1120px;
+  margin-inline:auto;
+}
+
+.eyebrow {
+  color:var(--accent);
+  font-size:.76rem;
+  font-weight:600;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+
+/* Header */
+
+header {
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:var(--bg);
+  border-bottom:1px solid var(--line);
+  margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));
+  padding-inline:max(16px,env(safe-area-inset-left,0px));
+}
+
+.bar {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding-block:.85rem;
+}
+
+.logo {
+  font:600 1.2rem var(--display);
+  text-decoration:none;
+  white-space:nowrap;
+}
+
+nav ul {
+  display:flex;
+  gap:1.2rem;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+
+nav a {
+  color:var(--muted);
+  font-size:.86rem;
+  text-decoration:none;
+}
+
+nav a:hover { color:var(--ink); }
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.5rem;
+  padding:.72rem 1.3rem;
+  border:1px solid var(--ink);
+  border-radius:4px;
+  background:transparent;
+  color:var(--ink);
+  font:600 .92rem var(--body);
+  text-decoration:none;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.btn:hover {
+  background:var(--ink);
+  color:var(--bg);
+}
+
+.btn.primary {
+  background:var(--accent);
+  border-color:var(--accent);
+  color:var(--accent-ink);
+}
+
+.btn.primary:hover { filter:brightness(1.1); }
+
+.btn.sm {
+  padding:.5rem 1rem;
+  font-size:.85rem;
+}
+
+/* General sections */
+
+section {
+  padding-block:clamp(3.5rem,8vw,6.5rem);
+  border-top:1px solid var(--line);
+}
+
+section.first { border-top:0; }
+
+.head {
+  display:flex;
+  flex-direction:column;
+  gap:.8rem;
+  max-width:50rem;
+  margin-bottom:clamp(2rem,4vw,3.2rem);
+}
+
+.head h2 {
+  font-size:clamp(1.9rem,4vw,2.7rem);
+  font-weight:600;
+}
+
+.head p {
+  color:var(--muted);
+  max-width:68ch;
+}
+
+/* Hero */
+
+.hero {
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:clamp(2rem,5vw,4.5rem);
+  align-items:center;
+}
+
+.hero h1 {
+  margin:1rem 0 1.2rem;
+  font-size:clamp(3rem,7vw,5.2rem);
+  font-weight:600;
+  letter-spacing:-.04em;
+  line-height:1.02;
+}
+
+.hero .role {
+  max-width:38ch;
+  font:500 clamp(1.25rem,2.3vw,1.65rem)/1.35 var(--display);
+}
+
+.hero .lead {
+  max-width:65ch;
+  margin:1.2rem 0 2rem;
+  color:var(--muted);
+}
+
+.cta {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.8rem;
+}
+
+.glance {
+  min-width:0;
+  padding:1.6rem 1.7rem 1.2rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:6px;
+}
+
+.glance-top {
+  padding-bottom:1.4rem;
+  border-bottom:2px solid var(--mark);
+}
+
+.glance h2 {
+  color:var(--muted);
+  font:600 .76rem var(--body);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+
+.glance .g-sub {
+  margin-top:.3rem;
+  font:600 1.25rem var(--display);
+}
+
+.glance dl { margin:0; }
+
+.g-row {
+  display:grid;
+  grid-template-columns:6.5rem minmax(0,1fr);
+  gap:1rem;
+  padding-block:.85rem;
+  border-bottom:1px solid var(--line);
+}
+
+.g-row:last-child { border:0; }
+
+.g-row dt {
+  color:var(--muted);
+  font-size:.82rem;
+}
+
+.g-row dd {
+  margin:0;
+  font-size:.93rem;
+  font-weight:500;
+  overflow-wrap:anywhere;
+}
+
+.g-row dd a {
+  color:var(--accent);
+  text-decoration:none;
+}
+
+/* Highlights */
+
+.results {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:2.6rem 2.8rem;
+}
+
+.res {
+  min-width:0;
+  padding-top:1.1rem;
+  border-top:2px solid var(--ink);
+}
+
+.res .n {
+  color:var(--accent);
+  font:600 clamp(2.8rem,5vw,3.7rem)/1 var(--display);
+  font-variant-numeric:tabular-nums;
+}
+
+.res h3 {
+  margin:.8rem 0 .35rem;
+  font:600 1.02rem var(--body);
+}
+
+.res p {
+  color:var(--muted);
+  font-size:.92rem;
+}
+
+.src {
+  display:block;
+  margin-top:.8rem;
+  color:var(--muted);
+  font-size:.74rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+
+.compliance {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.6rem 1.4rem;
+  margin-top:3rem;
+  padding-top:1.4rem;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:.92rem;
+}
+
+.compliance b { color:var(--ink); }
+
+/* Case study */
+
+.case-intro {
+  display:grid;
+  grid-template-columns:minmax(0,1.1fr) minmax(240px,.9fr);
+  gap:1.2rem;
+  margin-bottom:1.4rem;
+}
+
+.case-lead,.case-facts,.case-card {
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:6px;
+  padding:1.5rem;
+}
+
+.case-lead h3 {
+  font-size:1.55rem;
+  margin:.5rem 0 .8rem;
+}
+
+.case-lead p,.case-facts p,.case-card p {
+  color:var(--muted);
+  font-size:.94rem;
+}
+
+.case-facts strong { color:var(--ink); }
+
+.case-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1.2rem;
+}
+
+.case-card h3 {
+  font-size:1.28rem;
+  margin-bottom:.7rem;
+}
+
+.case-card ul {
+  margin:.2rem 0 0;
+  padding-left:1.2rem;
+  color:var(--muted);
+}
+
+.case-card li { padding:.2rem 0; }
+
+.note {
+  margin-top:1.2rem;
+  padding:1rem 1.2rem;
+  border-left:3px solid var(--mark);
+  background:var(--surface);
+  color:var(--muted);
+  font-size:.88rem;
+}
+
+.label {
+  display:inline-block;
+  margin-bottom:.55rem;
+  color:var(--accent);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+
+/* Projects */
+
+.projects {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1.2rem;
+}
+
+.project {
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  padding:1.5rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:6px;
+}
+
+.project-type {
+  color:var(--accent);
+  font-size:.72rem;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+
+.project h3 {
+  margin:.7rem 0;
+  font-size:1.4rem;
+}
+
+.project p {
+  color:var(--muted);
+  font-size:.94rem;
+}
+
+.tags {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.45rem;
+  margin-top:1rem;
+}
+
+.tag {
+  padding:.2rem .65rem;
+  border:1px solid var(--line);
+  border-radius:3px;
+  color:var(--muted);
+  font-size:.76rem;
+}
+
+.project-link {
+  display:inline-flex;
+  margin-top:auto;
+  padding-top:1.3rem;
+  color:var(--accent);
+  font-size:.9rem;
+  font-weight:600;
+  text-decoration:none;
+}
+
+/* Experience */
+
+.roles {
+  display:flex;
+  flex-direction:column;
+}
+
+.role-row {
+  display:grid;
+  grid-template-columns:minmax(0,270px) minmax(0,1fr);
+  gap:clamp(1.5rem,4vw,3.5rem);
+  padding-block:2.4rem;
+  border-top:1px solid var(--line);
+}
+
+.role-row:first-child {
+  padding-top:0;
+  border-top:0;
+}
+
+.meta h3 {
+  margin-bottom:.35rem;
+  font-size:1.5rem;
+}
+
+.meta .co {
+  color:var(--accent);
+  font-weight:600;
+}
+
+.meta .when {
+  margin-top:.3rem;
+  color:var(--muted);
+  font-size:.86rem;
+}
+
+.role-row ul {
+  display:flex;
+  flex-direction:column;
+  gap:.85rem;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+
+.role-row li {
+  position:relative;
+  max-width:70ch;
+  padding-left:1.3rem;
+  color:var(--muted);
+}
+
+.role-row li:before {
+  content:"";
+  position:absolute;
+  top:.68em;
+  left:0;
+  width:.42rem;
+  height:.42rem;
+  background:var(--mark);
+}
+
+/* Skills */
+
+.stack {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:2.6rem 3.5rem;
+}
+
+.grp h3 {
+  margin-bottom:.9rem;
+  font:600 1.02rem var(--body);
+}
+
+.chips {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+
+.chips li {
+  padding:.3rem .8rem;
+  border:1px solid var(--line);
+  border-radius:4px;
+  background:var(--surface);
+  font-size:.88rem;
+}
+
+/* Education */
+
+.list {
+  display:flex;
+  flex-direction:column;
+  border-top:2px solid var(--ink);
+}
+
+.list-row {
+  display:grid;
+  grid-template-columns:minmax(0,270px) minmax(0,1fr);
+  gap:clamp(1.5rem,4vw,3.5rem);
+  padding-block:1.4rem;
+  border-bottom:1px solid var(--line);
+}
+
+.list-row .when {
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+.list-row h3 { font-size:1.2rem; }
+
+.list-row p {
+  color:var(--muted);
+  font-size:.95rem;
+}
+
+/* Contact */
+
+.contact {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(2rem,5vw,4rem);
+  align-items:start;
+}
+
+.contact h2 {
+  font-size:clamp(2.4rem,5.5vw,3.8rem);
+  font-weight:600;
+  letter-spacing:-.03em;
+  line-height:1.02;
+}
+
+.contact .lead {
+  max-width:46ch;
+  margin-top:1.2rem;
+  color:var(--muted);
+}
+
+.rows {
+  min-width:0;
+  border-top:2px solid var(--ink);
+}
+
+.crow {
+  display:grid;
+  grid-template-columns:5.5rem minmax(0,1fr) auto;
+  gap:1rem;
+  align-items:center;
+  padding-block:1rem;
+  border-bottom:1px solid var(--line);
+}
+
+.crow .l {
+  color:var(--muted);
+  font-size:.74rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+
+.crow .val {
+  overflow-wrap:anywhere;
+  font-weight:500;
+  text-decoration:none;
+}
+
+.crow a.val:hover {
+  color:var(--accent);
+  text-decoration:underline;
+}
+
+.crow button {
+  padding:.3rem .75rem;
+  border:1px solid var(--line);
+  border-radius:3px;
+  background:transparent;
+  color:var(--muted);
+  font:500 .78rem var(--body);
+  cursor:pointer;
+}
+
+/* Footer */
+
+footer {
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:1rem;
+  padding-block:1.8rem 2.4rem;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:.85rem;
+}
+
+footer a { text-decoration:none; }
+
+/* Responsive layout */
+
+@media(max-width:900px) {
+  .hero,.contact,.case-intro { grid-template-columns:1fr; }
+  .results { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .role-row,.list-row {
+    grid-template-columns:1fr;
+    gap:1.2rem;
+  }
+  .list-row { gap:.3rem; }
+  .stack { grid-template-columns:1fr; }
+}
+
+@media(max-width:760px) {
+  nav { display:none; }
+  .projects,.case-grid { grid-template-columns:1fr; }
+  .logo { font-size:1.05rem; }
+}
+
+@media(max-width:520px) {
+  .results { grid-template-columns:1fr; }
+  .crow { grid-template-columns:1fr auto; }
+  .crow .l { grid-column:1/-1; }
+  .g-row { grid-template-columns:1fr; gap:.2rem; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  * { transition:none!important; animation:none!important; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#top">Divyanshi Tyagi</a>
+
+  <nav aria-label="Primary navigation">
+   <ul>
+    <li><a href="#case-study">Case Study</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+   </ul>
+  </nav>
+
+  <a class="btn primary sm" href="#contact">Contact</a>
+ </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="first">
+ <div class="wrap hero">
+  <div>
+   <span class="eyebrow">Technical Product Associate · Backend Engineering</span>
+   <h1>Divyanshi Tyagi</h1>
+
+   <p class="role">
+    Bringing product thinking and backend engineering together to make digital services more reliable.
+   </p>
+
+   <p class="lead">
+    A technical professional with 1+ year of experience on a nationwide e-governance platform
+    used across 29 states. I work across payment and refund workflows, GST integrations,
+    requirements, API development, automation, testing and production support. I bring
+    hands-on backend depth, stakeholder collaboration and a focus on reliable user outcomes
+    to product delivery.
+   </p>
+
+   <div class="cta">
+    <a class="btn primary" href="Divyanshi_Tyagi_Resume_Product_v2.pdf" download>Download resume</a>
+    <a class="btn" href="#case-study">Explore case study</a>
+   </div>
+  </div>
+
+  <aside class="glance" aria-labelledby="glance-title">
+   <div class="glance-top">
+    <h2 id="glance-title">At a glance</h2>
+    <p class="g-sub">Technical Product Associate</p>
+   </div>
+
+   <dl>
+    <div class="g-row"><dt>Experience</dt><dd>1+ year</dd></div>
+    <div class="g-row"><dt>Platform</dt><dd>Nationwide e-governance · 29 states</dd></div>
+    <div class="g-row"><dt>Domain</dt><dd>Payments, refunds, receipts, GST</dd></div>
+    <div class="g-row"><dt>Product</dt><dd>Requirements, stakeholder collaboration, feature delivery</dd></div>
+    <div class="g-row"><dt>Technical</dt><dd>Java 17/21, Spring Boot, REST APIs</dd></div>
+    <div class="g-row"><dt>Data</dt><dd>SQL, PostgreSQL, query optimization</dd></div>
+    <div class="g-row"><dt>Email</dt><dd><a href="mailto:divyanshikaushiktyagi@gmail.com">divyanshikaushiktyagi@gmail.com</a></dd></div>
+   </dl>
+  </aside>
+ </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section id="highlights">
+ <div class="wrap">
+  <div class="head">
+   <span class="eyebrow">Professional highlights</span>
+   <h2>Product delivery grounded in engineering</h2>
+   <p>Selected scale and delivery outcomes documented in my professional experience.</p>
+  </div>
+
+  <div class="results">
+   <article class="res">
+    <div class="n">29</div>
+    <h3>States supported</h3>
+    <p>Payment and related e-governance workflows on a nationwide platform.</p>
+    <span class="src">Fancy Number Website · NIC</span>
+   </article>
+
+   <article class="res">
+    <div class="n">1,000s</div>
+    <h3>Transactions per state</h3>
+    <p>Scheduled payment lifecycle workflows support thousands of transactions per state.</p>
+    <span class="src">Payment lifecycle automation</span>
+   </article>
+
+   <article class="res">
+    <div class="n">15+</div>
+    <h3>REST API endpoints</h3>
+    <p>Legacy Java/JSF application modernization while preserving existing business behavior.</p>
+    <span class="src">Legacy modernization project</span>
+   </article>
+  </div>
+
+  <div class="compliance">
+   <span>Core strengths</span>
+   <b>Product & Delivery</b>
+   <b>Payments</b>
+   <b>API Integrations</b>
+   <b>Automation</b>
+   <b>Production Support</b>
+  </div>
+ </div>
+</section>
+
+<!-- CASE STUDY -->
+<section id="case-study">
+ <div class="wrap">
+  <div class="head">
+   <span class="eyebrow">Featured case study</span>
+   <h2>Payment lifecycle across 29 states</h2>
+   <p>
+    A real-world e-governance workflow spanning payment verification, receipt generation and refunds.
+    This case study separates confirmed project scope from design considerations that would need further validation.
+   </p>
+  </div>
+
+  <div class="case-intro">
+   <div class="case-lead">
+    <span class="label">The challenge</span>
+    <h3>Keep payment records and citizen-facing workflows reliable at nationwide scale.</h3>
+    <p>
+     The platform needed dependable handling of payment confirmation, receipt generation and refunds across 29 states.
+     The work focused on automating these lifecycle steps and integrating external payment and GST services,
+     while addressing failures, delays and mismatches.
+    </p>
+   </div>
+
+   <aside class="case-facts">
+    <span class="label">Platform context</span>
+    <p><strong>Platform:</strong> Fancy Number Website</p>
+    <p><strong>Client:</strong> National Informatics Centre (NIC)</p>
+    <p><strong>Delivery:</strong> Aeologic Technologies</p>
+    <p><strong>Scale:</strong> 29 states; thousands of transactions per state</p>
+    <p><strong>Role:</strong> Requirements, backend/API work, automation, testing and production support</p>
+   </aside>
+  </div>
+
+  <div class="case-grid">
+
+   <article class="case-card">
+    <span class="label">01 · Problem</span>
+    <h3>Payment lifecycle coordination</h3>
+    <p>
+     Payment status confirmation, receipt generation and refund processing all need to stay aligned.
+     The implemented workflow automates these lifecycle activities through scheduled jobs, reducing
+     the need for manual follow-up. The resume does not quantify the previous manual workload or
+     specify a measured error reduction.
+    </p>
+   </article>
+
+   <article class="case-card">
+    <span class="label">02 · Users affected</span>
+    <h3>Multiple stakeholders, one reliable flow</h3>
+    <ul>
+     <li>Citizens using the platform to complete payment-related steps.</li>
+     <li>NIC stakeholders involved in requirements and platform delivery.</li>
+     <li>Operational and support teams who need accurate transaction status and dependable follow-up.</li>
+    </ul>
+    <p style="margin-top:.7rem">
+     The first two groups are directly reflected in the platform and stakeholder context;
+     the support-team impact is an operational implication rather than a separately quantified resume outcome.
+    </p>
+   </article>
+
+   <article class="case-card">
+    <span class="label">03 · What I built</span>
+    <h3>Automation plus external integrations</h3>
+    <ul>
+     <li>Scheduled payment verification workflows to confirm transaction status.</li>
+     <li>Scheduled receipt-generation workflows.</li>
+     <li>Scheduled refund-processing workflows.</li>
+     <li>Payment verification and GST API integrations.</li>
+     <li>Failure, delay and mismatch handling to help keep payment records accurate and user flows uninterrupted.</li>
+    </ul>
+   </article>
+
+   <article class="case-card">
+    <span class="label">04 · Decisions & trade-offs</span>
+    <h3>Why scheduled jobs?</h3>
+    <p>
+     <strong>Why scheduled jobs:</strong> Bank responses are often delayed, so scheduled verification
+     helps check transaction status again after the initial payment attempt and process updates
+     when the bank response becomes available.
+    </p>
+    <p style="margin-top:.65rem">
+     <strong>Other implementation details:</strong> Exact retry/backoff rules, reconciliation frequency,
+     refund state transitions, and the final handling path for a refund that remains failed should
+     be described based on the actual implementation.
+    </p>
+   </article>
+
+   <article class="case-card">
+    <span class="label">05 · Result</span>
+    <h3>Lifecycle automation at multi-state scale</h3>
+    <ul>
+     <li>Supports a nationwide platform spanning 29 states.</li>
+     <li>Handles thousands of transactions per state through scheduled workflows.</li>
+     <li>Automates payment verification, receipt generation and refunds without manual follow-up.</li>
+     <li>Integrations and exception handling help maintain accurate payment records and uninterrupted user flows.</li>
+    </ul>
+    <p style="margin-top:.7rem">
+     No verified percentage for reduced manual effort or error rates is stated in the resume,
+     so no such metric is claimed here.
+    </p>
+   </article>
+
+   <article class="case-card">
+    <span class="label">06 · What I'd improve next</span>
+    <h3>Make exceptions visible and actionable</h3>
+    <ul>
+     <li><strong>Lifecycle status dashboard:</strong> show payment, verification, receipt and refund states with timestamps and state-wise filters.</li>
+     <li><strong>Stuck-payment alerts:</strong> flag transactions that remain pending beyond an agreed threshold and route them to the right operational owner.</li>
+     <li><strong>Retry and exception visibility:</strong> expose retry history, failure reasons and unresolved refund cases so teams can prioritize follow-up.</li>
+    </ul>
+    <p style="margin-top:.7rem">
+     These are proposed next steps, not features claimed as already delivered.
+    </p>
+   </article>
+
+  </div>
+ </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+ <div class="wrap">
+  <div class="head">
+   <span class="eyebrow">Selected projects</span>
+   <h2>Engineering solutions and integrations</h2>
+   <p>Selected work across platform modernization and external service integration.</p>
+  </div>
+
+  <div class="projects">
+   <article class="project">
+    <span class="project-type">Backend Modernization</span>
+    <h3>Legacy Java / JSF Modernization</h3>
+    <p>
+     Migrated a large legacy application to 15+ REST API endpoints, preserving 100% of existing
+     business behavior and allowing the same logic to serve both the old UI and new clients.
+    </p>
+    <div class="tags">
+     <span class="tag">Java</span>
+     <span class="tag">Spring Boot</span>
+     <span class="tag">REST APIs</span>
+     <span class="tag">Legacy Systems</span>
+    </div>
+    <span class="project-link">Project details available on request</span>
+   </article>
+
+   <article class="project">
+    <span class="project-type">API Integration · Verification</span>
+    <h3>Vehicle Owner Name Matching System</h3>
+    <p>
+     Built a vehicle owner verification workflow integrating external Name Matching APIs,
+     with request validation and fast database lookups.
+    </p>
+    <div class="tags">
+     <span class="tag">Java</span>
+     <span class="tag">REST API</span>
+     <span class="tag">JDBC</span>
+     <span class="tag">PostgreSQL</span>
+    </div>
+    <span class="project-link">Project details available on request</span>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+ <div class="wrap">
+  <div class="head">
+   <span class="eyebrow">Experience</span>
+   <h2>From requirements to reliable delivery</h2>
+   <p>
+    Hands-on work across backend development, stakeholder collaboration,
+    integrations, automation and live platform support.
+   </p>
+  </div>
+
+  <div class="roles">
+   <article class="role-row">
+    <div class="meta">
+     <h3>Software Developer</h3>
+     <div class="co">Aeologic Technologies</div>
+     <div class="when">July 2025 – Present</div>
+     <div class="when">Client: National Informatics Centre (NIC)</div>
+     <div class="when">Project: Fancy Number Website</div>
+    </div>
+
+    <div>
+     <ul>
+      <li>
+       Own the payment lifecycle of a platform used across 29 states: automated payment verification,
+       receipt generation and refunds through scheduled jobs, handling thousands of transactions per
+       state without manual follow-up.
+      </li>
+      <li>
+       Turn requirements from NIC stakeholders into shipped features, covering requirement analysis,
+       design, development, test-case creation, API testing with Postman and deployment support
+       with cross-functional teams.
+      </li>
+      <li>
+       Integrate payment verification and GST APIs, handling failures, delays and mismatches
+       so payment records stay accurate and user flows are not disrupted.
+      </li>
+      <li>
+       Investigate and resolve production issues through log analysis and root-cause debugging,
+       keeping the live platform stable for users across states.
+      </li>
+      <li>
+       Design and maintain REST APIs that power core features of the Fancy Number Website,
+       with validation and exception handling.
+      </li>
+     </ul>
+
+     <div class="tags">
+      <span class="tag">Java 17/21</span>
+      <span class="tag">Spring Boot</span>
+      <span class="tag">REST APIs</span>
+      <span class="tag">PostgreSQL</span>
+      <span class="tag">Payment APIs</span>
+      <span class="tag">GST APIs</span>
+      <span class="tag">Postman</span>
+     </div>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+ <div class="wrap">
+  <div class="head">
+   <span class="eyebrow">Skills</span>
+   <h2>Product, domain and technical toolkit</h2>
+   <p>A combination of product delivery skills and backend engineering experience.</p>
+  </div>
+
+  <div class="stack">
+   <div class="grp">
+    <h3>Product & Delivery</h3>
+    <ul class="chips">
+     <li>Requirement Analysis</li>
+     <li>Stakeholder Collaboration</li>
+     <li>End-to-end Feature Delivery</li>
+     <li>Process Automation</li>
+     <li>Test-case Design</li>
+     <li>Production Issue Triage</li>
+    </ul>
+   </div>
+
+   <div class="grp">
+    <h3>Payments & Domain</h3>
+    <ul class="chips">
+     <li>Payment Verification</li>
+     <li>Refunds</li>
+     <li>Receipts</li>
+     <li>GST Integration</li>
+     <li>E-governance</li>
+    </ul>
+   </div>
+
+   <div class="grp">
+    <h3>Backend & APIs</h3>
+    <ul class="chips">
+     <li>Java 17/21</li>
+     <li>Spring Boot</li>
+     <li>REST APIs</li>
+     <li>Hibernate / JPA</li>
+     <li>API Integration</li>
+    </ul>
+   </div>
+
+   <div class="grp">
+    <h3>Data</h3>
+    <ul class="chips">
+     <li>SQL</li>
+     <li>PostgreSQL</li>
+     <li>Query Optimization</li>
+    </ul>
+   </div>
+
+   <div class="grp">
+    <h3>Tools</h3>
+    <ul class="chips">
+     <li>Postman</li>
+     <li>Git</li>
+     <li>Maven</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+ <div class="wrap">
+  <div class="head">
+   <span class="eyebrow">Education</span>
+   <h2>Academic background</h2>
+  </div>
+
+  <div class="list">
+   <div class="list-row">
+    <div class="when">November 2020 – June 2024</div>
+    <div>
+     <h3>B.Tech, Information Technology</h3>
+     <p>KIET Group of Institutions · CGPA: 7.6</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+ <div class="wrap contact">
+  <div>
+   <span class="eyebrow">Contact</span>
+   <h2 style="margin-top:1rem">Let's make digital services work better.</h2>
+   <p class="lead">
+    For technical product, backend engineering, payment workflow, API integration
+    or product delivery opportunities, feel free to get in touch.
+   </p>
+  </div>
+
+  <div class="rows">
+   <div class="crow">
+    <span class="l">Email</span>
+    <a class="val" id="email" href="mailto:divyanshikaushiktyagi@gmail.com">divyanshikaushiktyagi@gmail.com</a>
+    <button type="button" data-copy="email">Copy</button>
+   </div>
+
+   <div class="crow">
+    <span class="l">Phone</span>
+    <a class="val" id="phone" href="tel:+919045025778">+91 90450 25778</a>
+    <button type="button" data-copy="phone">Copy</button>
+   </div>
+
+   <div class="crow">
+    <span class="l">Resume</span>
+    <a class="val" href="Divyanshi_Tyagi_Resume_Product_v2.pdf" download>Download PDF</a>
+    <span></span>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+ <span>© <span id="year"></span> Divyanshi Tyagi</span>
+ <a href="#top">Back to top ↑</a>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+document.querySelectorAll('button[data-copy]').forEach(function(button) {
+  button.addEventListener('click', function() {
+    var target = document.getElementById(button.dataset.copy);
+    var original = button.textContent;
+
+    if (!navigator.clipboard) {
+      button.textContent = 'Copy unavailable';
+      return;
+    }
+
+    navigator.clipboard.writeText(target.textContent.trim()).then(function() {
+      button.textContent = 'Copied';
+
+      setTimeout(function() {
+        button.textContent = original;
+      }, 1500);
+
+    }).catch(function() {
+      button.textContent = 'Copy unavailable';
+
+      setTimeout(function() {
+        button.textContent = original;
+      }, 1500);
+    });
+  });
+});
+</script>
+
+</body>
+</html>
